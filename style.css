@@ -265,11 +265,11 @@ canvas[data-pick] {
   font-size: 14px;
   color: var(--dim);
 }
-.rose {
-  color: var(--red);
+.recovered {
+  color: #c64220;
 }
-.teal {
-  color: var(--green);
+.reference {
+  color: #18364c;
 }
 .legend {
   font-size: 14px;
